@@ -5,13 +5,14 @@ int main() {
     int N;
     cin >> N;
 
-    int num_long = (N / 4) - 1 + ((N % 4) ? 1 : 0);
+    int num_long = (N - 1) / 4;
 
     string s;
     s.reserve(2000);
     for (int i = 0; i < num_long; ++i) {
-        s.append("long ");
+        s += "long ";
     }
-    cout << s << "long int" << '\n';
+    s += "long int";
+    cout << s << '\n';
     return 0;
 }
